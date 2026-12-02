@@ -1,6 +1,10 @@
 **English** · [中文](README_CN.md)
 # learn-from-materials
 
+[![在 Socialistic 上试用 Learn from Materials · 材料学习助手](https://socialistic.ai/api/embed/learn-from-materials-847fc6?lang=zh)](https://socialistic.ai/zh/skill/learn-from-materials-847fc6?utm_source=github&utm_medium=readme&utm_campaign=december-final-exam-prep-students&utm_content=badge)
+
+免本地安装体验：[上传教材或课件在线试跑 learn-from-materials](https://socialistic.ai/zh/skill/learn-from-materials-847fc6?utm_source=github&utm_medium=readme&utm_campaign=december-final-exam-prep-students&utm_content=hyperlink)
+
 ![Icon](assets/icon.svg)
 
 > Turn books, PDFs, slides, Word documents, web pages, and multi-file material sets into traceable knowledge bases, interactive learning pages, and Markdown derived from the same content data.
